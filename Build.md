@@ -1,5 +1,6 @@
 ```
 bazel clean --expunge
+git clean -df
 ```
 
 ```
